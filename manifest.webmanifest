@@ -4,7 +4,7 @@
   "description": "Track golf strokes hole-by-hole and review your round history and handicap.",
   "start_url": "./index.html",
   "scope": "./",
-  "display": "standalone",
+  "display": "Standalone",
   "orientation": "portrait",
   "background_color": "#F3EEDF",
   "theme_color": "#1F3B2C",

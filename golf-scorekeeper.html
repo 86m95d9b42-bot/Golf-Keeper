@@ -31,9 +31,10 @@
     flex-direction:column;
     position:relative;
     overflow:hidden;
+    padding-top: env(safe-area-inset-top, 0px);
   }
 
-  .screen{ display:none; flex-direction:column; min-height:100vh; padding:20px 20px 32px; }
+  .screen{ display:none; flex-direction:column; min-height: calc(100vh - env(safe-area-inset-top, 0px)); padding:20px 20px 32px; }
   .screen.active{ display:flex; }
 
   /* ---------- Home ---------- */
